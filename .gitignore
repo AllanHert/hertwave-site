@@ -1,0 +1,69 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+*.key
+*.cert
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build extras
+/dist
+/.pnpm-store
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# capturas locais do ritmo da home (video/screenshot, nao versionar)
+/captures/
+
+# lighthouse audits (local artifacts)
+/_audits/
+C:*
+lh-*.report.*
+lh-final-screenshot.png
+lighthouse-*.report.*
+
+# backup das PNGs originais antes do resize Onda 3a
+/public/_originals/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
