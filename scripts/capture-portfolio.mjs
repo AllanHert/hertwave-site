@@ -27,7 +27,10 @@ import { dirname, join } from "node:path";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "public", "images", "portfolio");
 
-const TARGETS = [{ slug: "now-marketing", url: "https://nowmarketing.com.br" }];
+const TARGETS = [
+  { slug: "now-marketing", url: "https://nowmarketing.com.br" },
+  { slug: "now-imoveis", url: "https://nowimoveis.com" },
+];
 
 const WIDTH = 1440;
 const VH = 900;

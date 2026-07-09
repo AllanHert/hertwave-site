@@ -5,9 +5,9 @@ import type { Locale } from "@/i18n/config";
 // tocada. Aqui usamos screenshots full-page (página inteira) gerados por
 // `pnpm capture:portfolio`.
 //
-// RASCUNHO: só "now-marketing" é cliente real. Os demais são placeholders
-// reusando crops existentes até termos os clientes reais + o print de
-// referência do layout.
+// RASCUNHO: "now-marketing" e "now-imoveis" são clientes reais. Os demais são
+// placeholders reusando crops existentes até termos os clientes reais + o
+// print de referência do layout.
 
 export interface HomePortfolioItem {
   slug: string;
@@ -35,19 +35,19 @@ export const HOME_PORTFOLIO: readonly HomePortfolioItem[] = [
     thumb: "/images/portfolio/now-marketing.jpg",
     full: "/images/portfolio/now-marketing-full.jpg",
     fullWidth: 1440,
-    fullHeight: 10899,
+    fullHeight: 10673,
     real: true,
   },
   {
-    slug: "ph-02",
-    href: "#",
-    title: "Projeto (placeholder)",
-    category: TBD,
-    thumb: "/images/portfolio/site-04.jpg",
-    full: "/images/portfolio/site-04.jpg",
+    slug: "now-imoveis",
+    href: "https://nowimoveis.com",
+    title: "Now! Imóveis",
+    category: { pt: "Imobiliária", en: "Real estate" },
+    thumb: "/images/portfolio/now-imoveis.jpg",
+    full: "/images/portfolio/now-imoveis-full.jpg",
     fullWidth: 1440,
-    fullHeight: 900,
-    real: false,
+    fullHeight: 5243,
+    real: true,
   },
   {
     slug: "ph-03",
